@@ -3,93 +3,180 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Dotty | Learn to write letters with Dotty</title>
-<meta name="description" content="Dotty teaches children aged 3 to 7 to write every letter, step by step, with numbered start dots, arrows and friendly videos. Free on YouTube.">
-<meta property="og:title" content="Dotty | Learn to write letters with Dotty">
-<meta property="og:description" content="Step-by-step handwriting videos for children aged 3 to 7. Free on YouTube.">
+<title>Dotty | Learn to write every letter</title>
+<meta name="description" content="Dotty shows children aged 3 to 7 where to start, which way to go and when to lift the pencil. Short, calm handwriting videos for every letter, free on YouTube.">
+<meta property="og:title" content="Dotty | Learn to write every letter">
+<meta property="og:description" content="Short, calm handwriting videos for children aged 3 to 7. Free on YouTube.">
 <meta property="og:image" content="https://www.dottylearns.com/share.jpg">
 <meta property="og:url" content="https://www.dottylearns.com/">
-<meta name="theme-color" content="#F2A900">
+<meta name="theme-color" content="#FBF8F2">
 <link rel="icon" href="favicon.png">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
+<svg class="sprite" aria-hidden="true">
+  <defs>
+    <radialGradient id="dg" cx="38%" cy="32%" r="75%"><stop offset="0" stop-color="#FFE68A"/><stop offset=".55" stop-color="#FFC21A"/><stop offset="1" stop-color="#F0A000"/></radialGradient>
+  </defs>
+  <symbol id="dotty" viewBox="-50 -50 100 100">
+    <circle r="40" fill="url(#dg)" stroke="#E39A00" stroke-width="2"/>
+    <ellipse cx="-16" cy="-22" rx="12" ry="6.5" fill="#fff" opacity=".7" transform="rotate(-28 -16 -22)"/>
+    <ellipse cx="-13" cy="-4" rx="6" ry="7.5" fill="#2A1E3B"/><ellipse cx="13" cy="-4" rx="6" ry="7.5" fill="#2A1E3B"/>
+    <circle cx="-11" cy="-7" r="2.3" fill="#fff"/><circle cx="15" cy="-7" r="2.3" fill="#fff"/>
+    <ellipse cx="-25" cy="10" rx="7" ry="4.5" fill="#FF7F73" opacity=".55"/><ellipse cx="25" cy="10" rx="7" ry="4.5" fill="#FF7F73" opacity=".55"/>
+    <path d="M-11 9 Q0 27 11 9 Z" fill="#3A1F33"/><path d="M-5.5 16 Q0 22 5.5 16 Q0 13 -5.5 16 Z" fill="#FF8FB0"/>
+    <polygon points="27.0,-44.0 30.3,-35.5 39.4,-35.0 32.3,-29.3 34.6,-20.5 27.0,-25.4 19.4,-20.5 21.7,-29.3 14.6,-35.0 23.7,-35.5" fill="#FF7EB6" stroke="#fff" stroke-width="2" stroke-linejoin="round"/>
+  </symbol>
+</svg>
+
 <header class="top">
   <div class="wrap">
-    <a class="brand" href="/" aria-label="Dotty home"><img src="favicon.png" alt=""><span class="word" aria-hidden="true"><span>D</span><span>o</span><span>t</span><span>t</span><span>y</span></span></a>
-    <nav class="nav"><a class="hide-sm" href="#learn">What children learn</a><a class="hide-sm" href="#parents">For parents</a><a href="https://www.youtube.com/@DottyLearns">YouTube</a></nav>
+    <a class="brand" href="/" aria-label="Dotty, home"><svg aria-hidden="true"><use href="#dotty"/></svg><span class="word" aria-hidden="true"><span>D</span><span>o</span><span>t</span><span>t</span><span>y</span></span></a>
+    <nav class="nav"><a class="hide-sm" href="#method">How it works</a><a class="hide-sm" href="#parents">Parents</a><a href="https://www.youtube.com/@DottyLearns">YouTube</a></nav>
   </div>
 </header>
 
 <main>
-<section class="hero">
+<div class="hero">
   <div class="wrap">
     <div>
-      <span class="eyebrow">For children aged 3 to 7</span>
-      <h1>Learn to write every letter with Dotty</h1>
-      <p class="lead">Short, calm videos that show exactly where to start, which way to go and when to lift the pencil. Capital and small letters, A to Z, the way UK early-years teachers teach them.</p>
-      <div class="btns">
-        <a class="btn primary" href="https://www.youtube.com/@DottyLearns"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M8 5v14l11-7z"/></svg>Watch free on YouTube</a>
-        <a class="btn ghost" href="#learn">How it works</a>
+      <h1>Every letter, one stroke at a time.</h1>
+      <p class="lead">Dotty shows children aged 3 to 7 where to start, which way to go and when to lift the pencil. Short, calm videos for capital and small letters, A to Z.</p>
+      <div class="actions">
+        <a class="btn" href="https://www.youtube.com/@DottyLearns"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M7 4.5v15l13-7.5z"/></svg>Watch on YouTube</a>
+        <span class="note">Free. New videos every week.</span>
       </div>
     </div>
-    <div class="hero-art"><img src="dotty.png" width="480" height="480" alt="Dotty, a smiling golden ball with a pink star hair clip"></div>
+    <figure class="board" style="margin:0">
+      <svg id="draw" viewBox="0 24 560 316" role="img" aria-labelledby="draw-t">
+        <title id="draw-t">Capital A and small a being written stroke by stroke, with numbered start dots</title>
+        <line class="guide" x1="20" y1="70" x2="540" y2="70"/>
+        <line class="guide mid" x1="20" y1="185" x2="540" y2="185"/>
+        <line class="guide" x1="20" y1="300" x2="540" y2="300"/>
+        <g class="ghost">
+          <path d="M150 70 L72 300"/><path d="M150 70 L228 300"/><path d="M103 208 L197 208"/>
+          <path d="M424 206 A58 58 0 1 0 438 242 L438 185 L438 300"/>
+        </g>
+        <g id="ink">
+          <path class="s" stroke="#FF5F6D" d="M150 70 L72 300"/>
+          <path class="s" stroke="#3D9BFF" d="M150 70 L228 300"/>
+          <path class="s" stroke="#1FC48D" d="M103 208 L197 208"/>
+          <path class="s" stroke="#8B5CF6" d="M424 206 A58 58 0 1 0 438 242 L438 185 L438 300"/>
+        </g>
+        <g class="badge">
+          <circle cx="114" cy="56" r="14" fill="#FF5F6D"/><text x="114" y="56">1</text>
+          <circle cx="186" cy="56" r="14" fill="#3D9BFF"/><text x="186" y="56">2</text>
+          <circle cx="76" cy="208" r="14" fill="#1FC48D"/><text x="76" y="208">3</text>
+          <circle cx="452" cy="176" r="14" fill="#8B5CF6"/><text x="452" y="176">1</text>
+        </g>
+        <g id="rider" opacity="0"><use href="#dotty" x="-30" y="-30" width="60" height="60"/></g>
+      </svg>
+      <figcaption><span><i style="background:var(--coral)"></i>Start at the dot</span><span><i style="background:var(--blue)"></i>Follow the line</span><span><i style="background:var(--green)"></i>New colour, lift the pencil</span></figcaption>
+    </figure>
   </div>
-</section>
+</div>
 
-<section id="learn">
+<section id="method">
   <div class="wrap">
-    <h2>How Dotty teaches</h2>
-    <p class="sub">Every video follows the same simple pattern, so children always know what to do next.</p>
-    <div class="grid3">
-      <div class="card"><div class="dot" style="background:var(--coral)">1</div><h3>Start at the dot</h3><p>A numbered dot shows exactly where the pencil goes first, every time.</p></div>
-      <div class="card"><div class="dot" style="background:var(--blue)">&#8594;</div><h3>Follow the arrow</h3><p>Dotty rides along each stroke so children can see the direction and trace along.</p></div>
-      <div class="card"><div class="dot" style="background:var(--green)">&#9998;</div><h3>A new colour means lift</h3><p>When the colour changes, it is time to lift the pencil. Simple and easy to remember.</p></div>
+    <div class="head">
+      <h2>Three things to remember.</h2>
+      <p>Every video follows the same simple pattern, so children quickly learn to practise on their own.</p>
     </div>
+    <ol class="steps">
+      <li><span class="n" style="color:var(--coral)">1</span><h3>Start at the dot</h3><p>A numbered dot marks where the pencil goes down, so children always know where to begin.</p></li>
+      <li><span class="n" style="color:var(--blue)">2</span><h3>Follow the line</h3><p>Dotty rides along each stroke, which makes the direction easy to see and easy to copy.</p></li>
+      <li><span class="n" style="color:var(--green)">3</span><h3>New colour, new stroke</h3><p>When the colour changes, lift the pencil. A tricky rule becomes something children can see.</p></li>
+    </ol>
   </div>
 </section>
 
-<section>
+<section id="videos">
   <div class="wrap">
-    <h2>Videos for every stage</h2>
-    <p class="sub">New videos arrive every week.</p>
-    <div class="series">
-      <div class="card"><span class="tag" style="background:#E6EEFE;color:#2F6FEB">Letters A to Z</span><h3>Capital and small</h3><p>One letter per video, about 30 seconds each.</p></div>
-      <div class="card"><span class="tag" style="background:#EFE8FC;color:#7A4FD6">Trace Along</span><h3>Slow practice</h3><p>Extra slow so children can trace with a finger or pencil.</p></div>
-      <div class="card"><span class="tag" style="background:#FDE8F0;color:#E8508A">Shorts</span><h3>Quick reminders</h3><p>One letter in under a minute, perfect for a quick refresher.</p></div>
-      <div class="card"><span class="tag" style="background:#E3F6EC;color:#1E9E63">Compilations</span><h3>Watch and learn</h3><p>Several letters back to back for a longer session.</p></div>
+    <div class="head">
+      <h2>Latest videos.</h2>
+      <p>A new letter every Monday, Wednesday and Friday, with a quick Short to practise in between.</p>
     </div>
+    <div class="videos">
+      <a class="video" href="https://www.youtube.com/watch?v=TuWvBZWbrNc"><div class="thumb"><img src="thumb-g.jpg" width="800" height="450" alt="How to write G g" loading="lazy"></div><h3>Letter G g</h3><span>Capital and small</span></a>
+      <a class="video" href="https://www.youtube.com/watch?v=RqkUNsIUcvw"><div class="thumb"><img src="thumb-f.jpg" width="800" height="450" alt="How to write F f" loading="lazy"></div><h3>Letter F f</h3><span>Capital and small</span></a>
+      <a class="video" href="https://www.youtube.com/watch?v=pE0uzWaJwtI"><div class="thumb"><img src="thumb-a-to-e.jpg" width="800" height="450" alt="Learn to write A to E" loading="lazy"></div><h3>A to E in one go</h3><span>Five letters, back to back</span></a>
+    </div>
+    <a class="more" href="https://www.youtube.com/@DottyLearns/videos">See every video on YouTube</a>
   </div>
 </section>
 
-<section class="parents" id="parents">
+<section id="parents">
   <div class="wrap">
-    <h2>For parents and teachers</h2>
-    <p class="sub">Dotty is made to be calm, clear and safe for young children.</p>
-    <ul class="ticks">
-      <li>UK pre-cursive letter formation, matching what children learn in Reception and Year 1</li>
-      <li>Short videos with no flashing, no shouting and no sudden noises</li>
-      <li>Made for kids on YouTube, so YouTube's children's protections apply</li>
-      <li>Printable practice sheets are on the way</li>
+    <div class="head">
+      <h2>For parents and teachers.</h2>
+      <p>Made to be calm, clear and safe, so you can press play with confidence.</p>
+    </div>
+    <ul class="facts">
+      <li><b>Taught the school way</b><span>Pre-cursive letter shapes, as taught in UK Reception and Year 1.</span></li>
+      <li><b>Calm by design</b><span>A gentle pace with no flashing, no shouting and no sudden noises.</span></li>
+      <li><b>Made for Kids</b><span>Every video is marked Made for Kids, so YouTube's child protections apply.</span></li>
+      <li><b>Practice sheets</b><span>Printable tracing sheets for every letter are coming soon.</span></li>
     </ul>
   </div>
 </section>
 
-<section>
+<section class="hello">
   <div class="wrap">
-    <div class="cta">
-      <div><h2>Questions or ideas?</h2><p>We would love to hear what letters or topics your child would like next.</p></div>
-      <a class="btn ghost" href="mailto:hello@dottylearns.com">hello@dottylearns.com</a>
-    </div>
+    <h2>Say hello.</h2>
+    <p>Is there a letter, number or topic your child would love next? We read every email.</p>
+    <a class="mail" href="mailto:hello@dottylearns.com">hello@dottylearns.com</a>
   </div>
 </section>
 </main>
 
 <footer>
   <div class="wrap">
-    <span>&copy; 2026 Dotty Learns. Western Australia.</span>
-    <span><a href="privacy.html">Privacy policy</a> &nbsp;&middot;&nbsp; <a href="mailto:hello@dottylearns.com">Contact</a></span>
+    <span>&copy; 2026 Dotty Learns, Western Australia</span>
+    <nav><a href="https://www.youtube.com/@DottyLearns">YouTube</a><a href="privacy.html">Privacy</a><a href="mailto:hello@dottylearns.com">Contact</a></nav>
   </div>
 </footer>
+
+<script>
+(function(){
+  var svg=document.getElementById('draw'); if(!svg) return;
+  var ps=[].slice.call(svg.querySelectorAll('#ink .s')), ink=document.getElementById('ink');
+  var rider=document.getElementById('rider');
+  var L=ps.map(function(p){var l=p.getTotalLength();p.style.strokeDasharray=l;p.style.strokeDashoffset=l;return l;});
+  if(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches){ps.forEach(function(p){p.style.strokeDashoffset=0;});return;}
+  var SPEED=0.22, HOP=520, HOLD=2200, FADE=600, seg=[], total=0;
+  function pt(i,f){return ps[i].getPointAtLength(L[i]*f);}
+  function add(o){o.t0=total;total+=o.d;seg.push(o);}
+  add({k:'in',d:500});
+  for(var i=0;i<ps.length;i++){ add({k:'draw',i:i,d:L[i]/SPEED}); if(i<ps.length-1) add({k:'hop',i:i,d:HOP}); }
+  add({k:'hold',d:HOLD}); add({k:'out',d:FADE});
+  function ease(x){return x<.5?2*x*x:1-Math.pow(-2*x+2,2)/2;}
+  function place(p,lift){rider.setAttribute('transform','translate('+p.x.toFixed(1)+' '+(p.y-lift).toFixed(1)+')');}
+  var start=null, run=true;
+  function frame(now){
+    if(start===null) start=now;
+    var t=(now-start)%total, s=seg[0];
+    for(var j=0;j<seg.length;j++){ if(t>=seg[j].t0) s=seg[j]; }
+    var f=Math.min(1,(t-s.t0)/s.d);
+    ps.forEach(function(p,k){
+      var off=L[k];
+      if(s.k==='hold'||s.k==='out') off=0;
+      else if(s.k==='draw'){ off=k<s.i?0:(k===s.i?L[k]*(1-ease(f)):L[k]); }
+      else if(s.k==='hop'){ off=k<=s.i?0:L[k]; }
+      p.style.strokeDashoffset=off;
+    });
+    ink.style.opacity=s.k==='out'?(1-f):1;
+    if(s.k==='in'){ rider.setAttribute('opacity',f); place(pt(0,0),0); }
+    else if(s.k==='draw'){ rider.setAttribute('opacity',1); place(pt(s.i,ease(f)),0); }
+    else if(s.k==='hop'){ var a=pt(s.i,1), b=pt(s.i+1,0), e=ease(f); place({x:a.x+(b.x-a.x)*e,y:a.y+(b.y-a.y)*e},Math.sin(Math.PI*f)*46); }
+    else if(s.k==='hold'){ place(pt(ps.length-1,1),0); }
+    else { rider.setAttribute('opacity',1-f); }
+    if(run) requestAnimationFrame(frame);
+  }
+  if('IntersectionObserver' in window){
+    new IntersectionObserver(function(e){ var v=e[0].isIntersecting; if(v&&!run){run=true;start=null;requestAnimationFrame(frame);} else if(!v) run=false; }).observe(svg);
+  }
+  requestAnimationFrame(frame);
+})();
+</script>
 </body>
 </html>
